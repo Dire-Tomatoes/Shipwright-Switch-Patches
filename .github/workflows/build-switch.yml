@@ -10,7 +10,7 @@ jobs:
   generate-soh-otr:
     runs-on: ${{ (vars.LINUX_RUNNER && fromJSON(vars.LINUX_RUNNER)) || 'ubuntu-latest' }}
     steps:
-    - uses: actions/checkout@v3
+    - uses: actions/checkout@v4
     - name: Assemble source tree
       run: ./apply.sh --work-dir source
     - name: ccache
@@ -91,7 +91,7 @@ jobs:
     - name: Fix dubious ownership error
       if: ${{ vars.LINUX_RUNNER }}
       run: git config --global --add safe.directory '*'
-    - uses: actions/checkout@v3
+    - uses: actions/checkout@v4
     - name: Assemble source tree
       run: ./apply.sh --work-dir source
     - name: ccache
