@@ -1,0 +1,16 @@
+diff --git a/soh/CMakeLists.txt b/soh/CMakeLists.txt
+index 7277b2dfb..d9bcee73a 100644
+--- a/soh/CMakeLists.txt
++++ b/soh/CMakeLists.txt
+@@ -539,8 +539,11 @@ if (CMAKE_CXX_COMPILER_ID MATCHES "GNU|Clang|AppleClang")
+             -Wno-narrowing
+             -Wno-missing-braces
+             $<$<COMPILE_LANGUAGE:C>:
++                -std=gnu17
+                 -Werror-implicit-function-declaration
+                 -Wno-incompatible-pointer-types
++                -Wno-int-conversion
++                -Wno-implicit-int
+             >
+             $<$<COMPILE_LANGUAGE:CXX>:-fpermissive>
+             $<$<COMPILE_LANGUAGE:CXX>:

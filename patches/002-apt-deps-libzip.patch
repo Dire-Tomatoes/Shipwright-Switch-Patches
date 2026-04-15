@@ -1,0 +1,6 @@
+diff --git a/.github/workflows/apt-deps.txt b/.github/workflows/apt-deps.txt
+--- a/.github/workflows/apt-deps.txt
++++ b/.github/workflows/apt-deps.txt
+@@ -1 +1 @@
+-libusb-dev libusb-1.0-0-dev libsdl2-dev libsdl2-net-dev libpng-dev libglew-dev nlohmann-json3-dev libtinyxml2-dev libspdlog-dev ninja-build 
++libusb-dev libusb-1.0-0-dev libsdl2-dev libsdl2-net-dev libpng-dev libglew-dev libzip-dev zipcmp zipmerge ziptool nlohmann-json3-dev libtinyxml2-dev libspdlog-dev ninja-build
