@@ -12,9 +12,9 @@ jobs:
     steps:
     - uses: actions/checkout@v4
     - name: Assemble source tree
-      run: ./apply.sh --work-dir source
+      run: bash apply.sh --work-dir source
     - name: ccache
-      uses: hendrikmuhs/ccache-action@v1.2.11
+      uses: hendrikmuhs/ccache-action@v1.2.22
       with:
         key: ${{ runner.os }}-switch-otr-ccache-${{ github.ref }}-${{ github.sha }}
         restore-keys: |
@@ -93,9 +93,9 @@ jobs:
       run: git config --global --add safe.directory '*'
     - uses: actions/checkout@v4
     - name: Assemble source tree
-      run: ./apply.sh --work-dir source
+      run: bash apply.sh --work-dir source
     - name: ccache
-      uses: hendrikmuhs/ccache-action@v1.2.11
+      uses: hendrikmuhs/ccache-action@v1.2.22
       with:
         key: ${{ runner.os }}-switch-ccache-${{ github.ref }}-${{ github.sha }}
         restore-keys: |
